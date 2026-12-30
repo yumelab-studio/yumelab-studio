@@ -1,4 +1,4 @@
-name: generate snake
+name: Night patrol
 
 on:
   schedule:
@@ -15,6 +15,11 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
 
+      - uses: actions/checkout@v4
+        with:
+          path: source
+          persist-credentials: false
+      - run: node source/lab/patrol.cjs
       - uses: crazy-max/ghaction-github-pages@v3
         with:
           target_branch: output
