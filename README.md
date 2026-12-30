@@ -1,63 +1,31 @@
-<p align="center">
-  <img src="https://github.com/yumelab-studio/yumelab-studio/raw/main/tenor.gif" width="760">
-</p>
+<img src="./lab/banner.jpg" width="100%" alt="Yumelab Studio • The night shift">
 
-<p align="center">
-  <samp><b>𝚢𝚞𝚖𝚎𝚕𝚊𝚋-𝚜𝚝𝚞𝚍𝚒𝚘</b></samp>
-</p>
+<p align="center"><samp>ETF UNSA &nbsp; / &nbsp; DATA SCIENCE &amp; AI &nbsp; / &nbsp; SARAJEVO</samp></p>
 
-<p align="center">
-  <samp>𝚌𝚘𝚍𝚎 𝚎𝚡𝚙𝚎𝚛𝚒𝚖𝚎𝚗𝚝𝚜  ·  𝙰𝙸  </samp>
-</p>
+I study data science and AI in Sarajevo. Give me a strange pattern on a map and I'll probably spend the night figuring out what put it there.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7dd3fc,50:e0f2fe,100:93c5fd&height=3&section=header&text=&fontSize=0" width="700"/>
-</p>
+<img src="./lab/stickers.svg" width="100%" alt="Python, C++, Git, VS Code and Streamlit">
 
-<p align="center">
-  <img src="https://github.com/yumelab-studio/yumelab-studio/raw/main/1b609c74e1a806851c2f284fc02c3e24.gif" width="760">
-</p>
+### 🕸️ From the lab
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7dd3fc,50:e0f2fe,100:93c5fd&height=3&section=header&text=&fontSize=0" width="700"/>
-</p>
+**[01  /  NYC Yellow Taxi](https://github.com/yumelab-studio/IDAV-NYC-Taxi-Analysis)**  
+Where would you catch a cab at 3 AM? Explore pickup patterns, fares and travel times across New York in May and June 2025.
 
-<p align="center">
-  <samp><b>𝚝𝚎𝚌𝚑</b></samp>
-</p>
+[Launch dashboard ↗](https://idav-nyc-yellow-taxi.streamlit.app/) · [Watch the 55s demo](https://cdn.jsdelivr.net/gh/yumelab-studio/IDAV-NYC-Taxi-Analysis@main/presentation/GUI.mp4) · [Read the study](https://github.com/yumelab-studio/IDAV-NYC-Taxi-Analysis/blob/main/report/IDAV_NYC_Yellow_Taxi.pdf)
 
-<p align="center">
-  <samp>𝚙𝚢𝚝𝚑𝚘𝚗  ·  𝚌++  ·  𝚐𝚒𝚝  ·  𝚟𝚜 𝚌𝚘𝚍𝚎</samp>
-</p>
+**[02  /  SeismoFinance](https://github.com/yumelab-studio/avaia-seismofinance)**  
+Can earthquake data help predict a Japanese insurer’s next-day stock return? Seven models take a shot at the same question.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7dd3fc,50:e0f2fe,100:93c5fd&height=3&section=header&text=&fontSize=0" width="700"/>
-</p>
+[Open the demo notebook ↗](https://github.com/yumelab-studio/avaia-seismofinance/blob/main/notebooks/07_final_demo.ipynb) · [Compare models](https://github.com/yumelab-studio/avaia-seismofinance#results)
 
-<p align="center">
-  <samp><b>𝚊𝚌𝚝𝚒𝚟𝚒𝚝𝚢</b></samp>
-</p>
+### 🎧 Night patrol
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yumelab-studio&bg_color=0d1117&color=e0f2fe&line=7dd3fc&point=ffffff&area=true&hide_border=true&custom_title=" width="760">
-</p>
+<img width="100%" src="https://raw.githubusercontent.com/yumelab-studio/yumelab-studio/output/github-contribution-grid-snake.svg" alt="A pixel Spider-Man mask wearing headphones collects the squares on my GitHub contribution grid">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7dd3fc,50:e0f2fe,100:93c5fd&height=3&section=header&text=&fontSize=0" width="700"/>
-</p>
+<details>
+<summary><samp>🕷️ &nbsp; open the lab notebook</samp></summary>
 
-<p align="center">
-  <samp><b>𝚜𝚗𝚊𝚔𝚎</b></samp>
-</p>
+> **03:19** — Opened GitHub to fix one line in my README.  
+> **03:20** — The spider has headphones now.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/yumelab-studio/yumelab-studio/output/github-contribution-grid-snake.svg" alt="snake animation">
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7dd3fc,50:e0f2fe,100:93c5fd&height=3&section=header&text=&fontSize=0" width="700"/>
-</p>
-
-<p align="center">
-  <samp>𝚋𝚞𝚒𝚕𝚍𝚒𝚗𝚐 𝚝𝚑𝚒𝚗𝚐𝚜 ig</samp>
-</p>
+</details>
