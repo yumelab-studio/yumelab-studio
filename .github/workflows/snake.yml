@@ -6,6 +6,7 @@ on:
   push:
     paths:
       - arcade/arcade.cjs
+      - arcade/dashboard.cjs
 permissions:
   contents: write
 jobs:
@@ -16,6 +17,9 @@ jobs:
         with:
           persist-credentials: false
       - run: node arcade/arcade.cjs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: node arcade/dashboard.cjs
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: crazy-max/ghaction-github-pages@v3
