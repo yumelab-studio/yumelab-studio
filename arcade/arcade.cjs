@@ -25,7 +25,7 @@ if(x-last>108)route.push([x-62,218])
 route.push([x,y]);last=x
 }
 route.push([990,218])
-let frames=[],duration=0
+let coins=[];let frames=[],duration=0
 for(let i=1;i<route.length;i++){
 let [x,y]=route[i-1],[u,v]=route[i],jump=v!==218||y!==218
 let n=Math.max(jump?12:1,Math.ceil((u-x)/5))
@@ -34,12 +34,13 @@ let t=j/n
 frames.push([Math.round(x+(u-x)*t)-20,Math.round(y+(v-y)*t-(jump?112*t*(1-t):0))-48])
 }
 if(v!==218){
-let id='coin'+i
+coins.push([u,v,frames.length-2]);let id='coin'+i
 items+='<g transform="translate('+u+' '+v+')">'+rect(-9,0,18,5,'#437af1')+rect(-9,0,18,2,'#a5daff')+'<g class="'+id+'">'+rect(-6,-22,12,14,'#f48b24')+rect(-4,-24,8,18,'#ffce42')+rect(-2,-21,3,10,'#fff8c7')+'</g></g>'
 anim+='.'+id+'{animation:collect'+i+' TIME steps(1) infinite}@keyframes collect'+i+'{0%{opacity:1}P'+i+'%{opacity:0}}'
 anim=anim.replace('P'+i+'%', 'FRAME'+(frames.length-2)+'%')
 }
 }
+require('./loop.cjs')(scene,frames,coins,body,stride.map(sprite))
 duration=frames.length/25+'s'
 anim=anim.replaceAll('TIME',duration).replace(/FRAME(\d+)/g,(_,n)=>(100*n/frames.length).toFixed(3))
 anim+='.hero{animation:run '+duration+' linear infinite}@keyframes run{'+frames.map(([x,y],i)=>(100*i/frames.length).toFixed(3)+'%{transform:translate('+x+'px,'+y+'px)}').join('')+'100%{transform:translate(990px,170px)}}'
@@ -47,7 +48,9 @@ return '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox
 }
 async function main(){
 let points=[]
-if(process.argv[2]){
+if(process.argv[2]==='snapshot'){
+for(let m of fs.readFileSync('dist/rooftops.svg','utf8').matchAll(/translate\((\d+) (\d+)\)/g))if(+m[2]>=104)points.push([+m[1],+m[2]])
+}else if(process.argv[2]){
 let input=fs.readFileSync(process.argv[2],'utf8')
 for(let m of input.matchAll(/class="c c\d+" x="(\d+)" y="(\d+)"/g))points.push([48+17*((m[1]-2)/16),104+16*((m[2]-2)/16)])
 }else{
